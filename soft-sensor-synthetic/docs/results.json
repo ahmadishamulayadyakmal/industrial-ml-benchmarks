@@ -1,0 +1,54 @@
+{
+  "data": {
+    "kind": "SYNTHETIC, physics-grounded oxygen/mass balance (no plant data)",
+    "n_calibration": 120,
+    "n_heats": 600,
+    "n_test": 120,
+    "n_train": 360,
+    "seed": 20261124,
+    "split_fractions": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  },
+  "targets": {
+    "end_c_wt_pct": {
+      "baseline": "train-set mean predictor",
+      "baseline_mae": 0.06117,
+      "conformal_coverage_target": 0.9,
+      "conformal_empirical_coverage_test": 0.916667,
+      "conformal_half_width": 0.019217,
+      "mae_bootstrap_ci95": [
+        0.007778,
+        0.01077
+      ],
+      "mae_improvement_pct": 85.0,
+      "model_mae": 0.009176,
+      "model_r2": 0.968876,
+      "model_rmse": 0.012532,
+      "oxygen_association_sign": -1,
+      "physics_only_mae": 0.062815,
+      "residual_calibration_mean": -0.001601,
+      "unit": "wt%"
+    },
+    "end_temp_c": {
+      "baseline": "train-set mean predictor",
+      "baseline_mae": 5.275349,
+      "conformal_coverage_target": 0.9,
+      "conformal_empirical_coverage_test": 0.933333,
+      "conformal_half_width": 4.837459,
+      "mae_bootstrap_ci95": [
+        1.887723,
+        2.4727
+      ],
+      "mae_improvement_pct": 59.049,
+      "model_mae": 2.160282,
+      "model_r2": 0.224262,
+      "model_rmse": 2.721445,
+      "physics_only_mae": 7.385163,
+      "residual_calibration_mean": -0.274463,
+      "unit": "degC"
+    }
+  }
+}
