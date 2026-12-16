@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: CALPHAD features & mechanical properties
+title: BOF endpoint soft sensor (synthetic data)
 message: If you use this software, please cite it.
 type: software
 version: 0.1.0
@@ -9,4 +9,4 @@ authors:
   - family-names: Akmal
     given-names: Ahmad Ishamul Ayady
 abstract: >-
-  Open-data metallurgy case study: CALPHAD features & mechanical properties.
+  Synthetic-data demonstration of a BOF endpoint soft sensor (ridge residual model with conformal intervals). Not plant data.

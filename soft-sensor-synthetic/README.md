@@ -1,4 +1,6 @@
-# Steelmaking soft sensors and steel fatigue (C05)
+# BOF endpoint soft sensor (SYNTHETIC data)
+
+> **SYNTHETIC DATA. Not plant data.** Every number in this folder comes from a simulated 600-heat campaign. It says nothing about real-plant accuracy. No steel-fatigue model is implemented here; the NIMS fatigue data is cited as literature only and is not reproduced.
 
 ## Industrial problem
 
