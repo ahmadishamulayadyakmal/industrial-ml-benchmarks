@@ -14,7 +14,7 @@ This repository implements **one scoped slice**: a BOF endpoint soft sensor that
 
 **The implemented case uses no downloaded or plant dataset.** `src/bof_soft_sensor.py` generates a deterministic synthetic campaign (600 heats, seed `20261124`) from a simplified oxygen/mass balance with realistic stoichiometry (Si → SiO₂: 8.0 Nm₃ O₂ per tonne per wt%; C → CO: 9.33 Nm₃ O₂ per tonne per wt%). Inputs are hot-metal mass/temperature/C/Si, scrap mass, lime mass and total blown oxygen. The generator includes a mild, source-driven campaign drift in lance utilisation so a time-aware split is meaningful.
 
-The wider C05 context — NIMS MatNavi / Agrawal supplementary data (D05), MatBench steels, and journal-documented plant results — is cited below as **external literature only**. No plant or proprietary data is held here; plant numbers quoted from papers are not independently reproduced.
+The wider C05 context — NIMS MatNavi / Agrawal supplementary data (D05), MatBench steels, and journal-documented plant results — is **cited, not reproduced**: it is external literature only and no dataset from it is stored or used here. No plant or proprietary data is held here; plant numbers quoted from papers are not independently reproduced.
 
 > Only open data and published literature are used for context. No plant or proprietary data are included. All numbers in "Results" below were computed locally on synthetic data.
 
