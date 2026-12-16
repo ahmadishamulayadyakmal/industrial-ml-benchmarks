@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: BOF endpoint soft sensor (synthetic data)
+message: If you use this software, please cite it.
+type: software
+version: 0.1.0
+date-released: 2026-11-24
+license: MIT
+authors:
+  - family-names: Akmal
+    given-names: Ahmad Ishamul Ayady
+abstract: >-
+  Synthetic-data demonstration of a BOF endpoint soft sensor (ridge residual model with conformal intervals). Not plant data.
