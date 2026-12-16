@@ -8,6 +8,13 @@ file is committed to this repository.
 - **Download URL:** https://archive.ics.uci.edu/static/public/851/data.csv
 - **Size:** 2,731,389 bytes
 - **SHA-256:** `9b1cee6f9cb9cd9df2b95814ca90a9a2ff15b7f5f1fba0fae3c643e82072eacc`
+- **Same data, second pin (D3):** `steel-data-quality-gate` pins the zip download, not the CSV:
+  `steel+industry+energy+consumption.zip`, 481,973 bytes, SHA-256
+  `d82d28b33780ff1582507fcf08ae764ff648af459d58234370c551e62aadeaef`. That zip holds
+  `Steel_industry_data.csv` (2,731,389 bytes) whose SHA-256 is the same
+  `9b1cee6f...2eacc` as above. Both pins were re-checked on 2026-12-16 by downloading
+  both files from UCI. They agree: one dataset, two file formats. The `steel-data-quality-gate`
+  catalog (`data/catalog.yml`, entry D09) is the canonical register.
 - **Rows:** 35,040 (+ header), 11 columns, 15-minute resolution, year 2018
 - **Source plant:** DAEWOO Steel Co. Ltd, Gwangyang, South Korea
 - **DOI:** 10.24432/C52G8C
