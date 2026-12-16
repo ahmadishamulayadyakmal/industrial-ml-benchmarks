@@ -1,0 +1,19 @@
+# Data (downloaded by the notebooks from UCI; never committed)
+data/
+*.csv
+# Result tables in outputs/ ARE committed (exported from the executed notebooks)
+!outputs/*.csv
+*.mat
+
+# Python
+__pycache__/
+*.pyc
+.venvs/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
