@@ -98,7 +98,7 @@ A finite-difference check confirms that increasing blown oxygen lowers the predi
 - `tests/` — 14 tests covering data integrity, leakage, estimator correctness, headline result, baseline comparison and uncertainty.
 - `docs/results.json`, `docs/results.md` — generated, checked-in evidence.
 - `docs/model_card.md`, `docs/vv_report_bof.md` — reporting artefacts.
-- `.github/workflows/ci.yml` — installs dependencies, runs pytest and checks result reproducibility.
+- `../.github/workflows/ci.yml` (repository root, job `soft-sensor-synthetic`) — installs dependencies, runs pytest and checks result reproducibility.
 - `CONTRIBUTING.md` — how to propose changes.
 
 Only open data and published literature are used for context. No plant or proprietary data are included. All artefacts are written in English.

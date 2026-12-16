@@ -11,6 +11,6 @@
 - `docs/model_card_bof.md` — filled model card for the synthetic BOF soft sensor.
 - `docs/vv_template.md` — blank verification/validation template.
 - `docs/vv_report_bof.md` — filled V&V report for the synthetic BOF soft sensor.
-- `.github/workflows/ci.yml` — installs dependencies, runs pytest and verifies results are reproducible.
+- `../.github/workflows/ci.yml` (repository root, job `soft-sensor-synthetic`) — installs dependencies, runs pytest and verifies results are reproducible.
 
 Case-specific results and reproduction notes are in `README.md` and `docs/results.md`.
